@@ -46,7 +46,7 @@ Es recomana fer servir ***IntelliJ IDEA*** per a la construcció de l'aplicació
 
 ## Llicència
 
-[LMP](https://github.com/Nilcm01/LMP) © 2024 de [Nilcm01](https://github.com/Nilcm01) té llicència [CC BY-NC-SA 4](https://creativecommons.org/licenses/by-nc-sa/4.0).
+[LMP](https://github.com/Nilcm01/LMP) © 2024-2025 de [Nilcm01](https://github.com/Nilcm01) té llicència [CC BY-NC-SA 4](https://creativecommons.org/licenses/by-nc-sa/4.0).
 
 ### Sou lliure de:
 - Compartir: copiar i redistribuir el material en qualsevol mitjà i format

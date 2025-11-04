@@ -12,6 +12,8 @@ public class Start extends JFrame {
     private JTextField fieldPathLibrary;
     private JTextField fieldPathDevice;
     private JLabel subtitle;
+    private JLabel credits;
+    private JLabel version;
     private JFileChooser chooserPathDevice;
 
     public Start() {
